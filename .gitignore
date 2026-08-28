@@ -1,8 +1,6 @@
 .venv/
 models/
 examples/output/
-examples/input/*.png
-examples/input/*.jpg
 docs/*.log
 __pycache__/
 *.pyc

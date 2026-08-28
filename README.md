@@ -45,6 +45,55 @@ bash scripts/verify.sh                              # 설치 검수(끝까지 �
 --overwrite  이미 있는 출력도 다시 만든다
 ```
 
+## 예시
+
+장면 둘에 20변형을 다 돌린 결과다(새로 돌리지 않고 개발 때 나온 것을 그대로 실었다). 왼쪽이 원본, 오른쪽 둘이 각 장면의 결과다.
+
+| | 장면 A | 장면 B |
+|---|---|---|
+| **원본** | <img src="examples/gallery/sample_a__original.webp" width="300"> | <img src="examples/gallery/sample_b__original.webp" width="300"> |
+
+### 계절·식생
+
+| 변형 | 지시문 | 장면 A | 장면 B |
+|---|---|---|---|
+| `V_summer`<br>여름 | Shift the palette towards high summer: make the vegetation a deeper, more saturated green and the dry patches slightly darker, with a little more haze in the air. | <img src="examples/gallery/sample_a__V_summer.webp" width="260"> | <img src="examples/gallery/sample_b__V_summer.webp" width="260"> |
+| `V_autumn`<br>가을 | Shift the palette towards late autumn: turn the grass and low vegetation ochre and russet-brown, warm the overall colour slightly, and desaturate the greens. | <img src="examples/gallery/sample_a__V_autumn.webp" width="260"> | <img src="examples/gallery/sample_b__V_autumn.webp" width="260"> |
+| `V_winter`<br>겨울 | Shift the palette towards midwinter: make the grass pale straw and grey-brown, desaturate the greens almost completely, add a thin light frost tone on the open ground, and cool the overall colour. Do not add a blanket of snow. | <img src="examples/gallery/sample_a__V_winter.webp" width="260"> | <img src="examples/gallery/sample_b__V_winter.webp" width="260"> |
+| `V_early_spring`<br>초봄 | Shift the palette towards early spring before the leaves are out: mostly last year's pale dry grass with only a faint green tint coming through, and slightly cool light. | <img src="examples/gallery/sample_a__V_early_spring.webp" width="260"> | <img src="examples/gallery/sample_b__V_early_spring.webp" width="260"> |
+| `V_late_autumn`<br>늦가을 | Shift the palette towards the end of autumn: deep brown and grey-brown ground, the greens nearly gone, a slightly colder and flatter light. | <img src="examples/gallery/sample_a__V_late_autumn.webp" width="260"> | <img src="examples/gallery/sample_b__V_late_autumn.webp" width="260"> |
+| `V_drought`<br>가뭄 | Shift the palette towards a dry spell: bleach the ground and the grass a little, raise the pale dusty tone slightly, and desaturate the greens. | <img src="examples/gallery/sample_a__V_drought.webp" width="260"> | <img src="examples/gallery/sample_b__V_drought.webp" width="260"> |
+| `V_wet_ground`<br>비 온 뒤 | Shift the palette towards just after rain: darken the ground and the roads slightly, deepen the colour of the vegetation, and cool the overall tone a little. Do not add puddles or reflections. | <img src="examples/gallery/sample_a__V_wet_ground.webp" width="260"> | <img src="examples/gallery/sample_b__V_wet_ground.webp" width="260"> |
+
+### 광원
+
+| 변형 | 지시문 | 장면 A | 장면 B |
+|---|---|---|---|
+| `V_morning`<br>아침 | Shift the light towards early morning: slightly warmer colour and slightly lower overall brightness, with a faint sense of light coming from one low direction. | <img src="examples/gallery/sample_a__V_morning.webp" width="260"> | <img src="examples/gallery/sample_b__V_morning.webp" width="260"> |
+| `V_noon_harsh`<br>정오 | Shift the light towards high noon: slightly brighter, a little more contrast between the lit ground and the darker vegetation, and neutral colour. | <img src="examples/gallery/sample_a__V_noon_harsh.webp" width="260"> | <img src="examples/gallery/sample_b__V_noon_harsh.webp" width="260"> |
+| `V_golden`<br>늦은오후 | Shift the light towards late afternoon: a slightly warm tone on the open ground and a slightly cooler tone in the shade, with a faint sense of low directional light. | <img src="examples/gallery/sample_a__V_golden.webp" width="260"> | <img src="examples/gallery/sample_b__V_golden.webp" width="260"> |
+| `V_dusk`<br>박명 | Shift the light towards dusk: slightly cooler blue colour, a little lower contrast and a little lower brightness, with no strong direct light. | <img src="examples/gallery/sample_a__V_dusk.webp" width="260"> | <img src="examples/gallery/sample_b__V_dusk.webp" width="260"> |
+| `V_blue_hour`<br>청색시간 | Shift the light towards the blue minutes just after sunset: cool blue-grey colour and clearly lower brightness, with flat diffuse light and no direct sun. | <img src="examples/gallery/sample_a__V_blue_hour.webp" width="260"> | <img src="examples/gallery/sample_b__V_blue_hour.webp" width="260"> |
+| `V_overcast`<br>흐림 | Shift the light towards a fully overcast sky: flat neutral-grey diffuse light with lower contrast and slightly muted colour. | <img src="examples/gallery/sample_a__V_overcast.webp" width="260"> | <img src="examples/gallery/sample_b__V_overcast.webp" width="260"> |
+
+### 대기
+
+| 변형 | 지시문 | 장면 A | 장면 B |
+|---|---|---|---|
+| `V_haze`<br>옅은 흐림 | Add a light atmospheric haze: reduce contrast slightly with distance and lift the darkest tones a little, keeping every object clearly visible. | <img src="examples/gallery/sample_a__V_haze.webp" width="260"> | <img src="examples/gallery/sample_b__V_haze.webp" width="260"> |
+| `V_fog_light`<br>얇은 안개 | Add a thin low fog: soften contrast a little and lift the shadows slightly, keeping every road, boundary and vehicle clearly visible. Keep the fog thin. | <img src="examples/gallery/sample_a__V_fog_light.webp" width="260"> | <img src="examples/gallery/sample_b__V_fog_light.webp" width="260"> |
+| `V_dust`<br>먼지 | Add a faint dust-laden air: a slightly yellow-brown cast over the whole frame with mildly reduced contrast, keeping every object clearly visible. | <img src="examples/gallery/sample_a__V_dust.webp" width="260"> | <img src="examples/gallery/sample_b__V_dust.webp" width="260"> |
+| `V_smoke_distant`<br>원거리 연무 | Add a faint grey veil as if from distant smoke: slightly desaturate and lift the dark tones, keeping every object clearly visible. | <img src="examples/gallery/sample_a__V_smoke_distant.webp" width="260"> | <img src="examples/gallery/sample_b__V_smoke_distant.webp" width="260"> |
+
+### 센서·촬영 편차
+
+| 변형 | 지시문 | 장면 A | 장면 B |
+|---|---|---|---|
+| `V_lowlight_noise`<br>저조도+잡음 | Make it look captured at lower light with a less sensitive sensor: lower brightness, slightly muted colour and visible fine sensor noise, keeping every object visible. | <img src="examples/gallery/sample_a__V_lowlight_noise.webp" width="260"> | <img src="examples/gallery/sample_b__V_lowlight_noise.webp" width="260"> |
+| `V_washed`<br>과다노출 | Make it look slightly over-exposed: raise the brightness, wash out the lightest ground a little and reduce overall contrast and saturation. | <img src="examples/gallery/sample_a__V_washed.webp" width="260"> | <img src="examples/gallery/sample_b__V_washed.webp" width="260"> |
+| `V_wb_cool`<br>WB 냉각 | Shift the white balance cooler as if the camera were mis-set: a light blue-cyan cast over the whole frame with the brightness and contrast unchanged. | <img src="examples/gallery/sample_a__V_wb_cool.webp" width="260"> | <img src="examples/gallery/sample_b__V_wb_cool.webp" width="260"> |
+
+모든 결과는 `--steps 50 --cfg 6.0` · thinking·reflection 켬 · 시드는 파일명·변형에서 정해지는 고정값이라 같은 입력이면 언제 돌려도 같은 그림이 나온다.
 ## 변형 20종
 
 | 축 | 변형 |
@@ -101,7 +150,8 @@ scripts/setup_env.sh       venv 생성
 scripts/fetch_model.sh     가중치 내려받기 또는 심링크
 third_party/diffusers-step1x   포크 diffusers 스냅샷(step1xedit_v1p2) — 검증한 판 그대로 동봉
 requirements.txt           확인된 버전 조합
-examples/input             입력을 여기에 둔다   examples/output  결과
+examples/input             입력(샘플 2장 포함)  examples/output  결과
+examples/gallery           README 예시 이미지 42장
 requirements.lock.txt      검증된 전체 핀(setup_env.sh 가 기본으로 쓴다)
 models/                    기본 HF_HOME
 docs/                      설치·검증 로그
