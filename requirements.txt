@@ -1,0 +1,16 @@
+# Step1X-Edit-v1p2 (ReasonEdit-S) 를 돌리는 데 필요한 전부.
+# 이 목록은 2026-08-28 에 실제로 돌려 확인한 조합이다 — 버전을 올리기 전에 examples 로 재확인할 것.
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.55.0          # 모델 카드 요구 · 5.x 에서는 프로세서가 안 맞는다
+accelerate==1.14.0
+safetensors
+huggingface_hub
+pillow
+numpy<2
+megfile                        # 포크 diffusers 가 import 한다
+httpx                          # megfile 이 런타임에 요구한다
+qwen_vl_utils                  # 같은 이유
+sentencepiece
+protobuf
+importlib_metadata               # diffusers 가 요구한다
