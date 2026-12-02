@@ -1,5 +1,5 @@
 .venv/
-models/
+/models/
 examples/output/
 docs/*.log
 __pycache__/
